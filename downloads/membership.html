@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Membership | IRON&amp;LIME Fitness</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#282a2b",
+                    "on-primary": "#68000e",
+                    "inverse-primary": "#bf0024",
+                    "background": "#121415",
+                    "on-primary-fixed-variant": "#930019",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-tertiary-container": "#282a2a",
+                    "error-container": "#93000a",
+                    "primary": "#ffb3af",
+                    "surface-variant": "#333536",
+                    "on-error": "#690005",
+                    "primary-fixed": "#ffdad8",
+                    "tertiary": "#c6c6c7",
+                    "on-secondary": "#2e3133",
+                    "error": "#ffb4ab",
+                    "on-secondary-fixed": "#191c1e",
+                    "on-primary-container": "#5c000b",
+                    "surface-bright": "#38393a",
+                    "outline-variant": "#5f3e3d",
+                    "on-background": "#e2e2e3",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "inverse-on-surface": "#2f3132",
+                    "on-surface": "#e2e2e3",
+                    "secondary-container": "#47494c",
+                    "secondary-fixed": "#e1e2e5",
+                    "on-tertiary": "#2f3131",
+                    "on-surface-variant": "#e9bcb9",
+                    "primary-container": "#ff5357",
+                    "on-secondary-fixed-variant": "#444749",
+                    "surface": "#121415",
+                    "primary-fixed-dim": "#ffb3af",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-lowest": "#0c0e0f",
+                    "surface-tint": "#ffb3af",
+                    "outline": "#b08784",
+                    "secondary-fixed-dim": "#c5c7c9",
+                    "on-primary-fixed": "#410006",
+                    "inverse-surface": "#e2e2e3",
+                    "secondary": "#c5c7c9",
+                    "surface-container-highest": "#333536",
+                    "surface-dim": "#121415",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "surface-container-low": "#1a1c1d",
+                    "on-secondary-container": "#b7b8bb",
+                    "surface-container": "#1e2021",
+                    "tertiary-container": "#909191",
+                    "on-error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "unit": "4px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Anton"],
+                    "display-lg": ["Anton"],
+                    "label-sm": ["Space Grotesk"],
+                    "headline-lg": ["Anton"],
+                    "headline-lg-mobile": ["Anton"],
+                    "label-bold": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "display-lg": ["72px", {"lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.1", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .backdrop-glow {
+            background: radial-gradient(circle at 50% 50%, rgba(255, 83, 87, 0.15) 0%, rgba(18, 20, 21, 0) 70%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md shadow-md">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-4">
+<div class="font-display-lg text-headline-md font-black tracking-tighter text-primary-container">IRON&amp;LIME</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Home</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Classes</a>
+<a class="font-label-bold text-label-bold text-primary-container border-b-2 border-primary-container pb-1" href="#">Membership</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Trainers</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-fixed font-label-bold text-label-bold px-6 py-2 rounded-full hover:scale-105 active:scale-95 transition-all">
+            Join Now
+        </button>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop text-center mb-20 relative">
+<div class="absolute inset-0 -z-10 backdrop-glow blur-3xl opacity-50"></div>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-6 leading-none">COMMIT TO <span class="text-primary-container">EXCELLENCE</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+            Choose the plan that fuels your ambition. From casual lifting to elite performance training, we have the space and the community for you.
+        </p>
+</section>
+<!-- Pricing Tiers -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter items-stretch">
+<!-- Basic Tier -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant flex flex-col justify-between group hover:border-primary-container/50 transition-all duration-300">
+<div>
+<div class="mb-8">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">Entry Level</span>
+<h3 class="font-headline-lg text-headline-md md:text-headline-lg mt-2">Basic</h3>
+</div>
+<div class="flex items-baseline gap-1 mb-8">
+<span class="font-display-lg text-headline-lg text-primary-container">$29</span>
+<span class="text-on-surface-variant font-label-sm">/mo</span>
+</div>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Unlimited Gym Access</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Locker Room Access</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Standard Equipment</span>
+</li>
+</ul>
+</div>
+<button class="w-full py-4 border border-primary-container text-primary-container font-label-bold text-label-bold rounded-lg hover:bg-primary-container hover:text-on-primary-fixed transition-all duration-200">
+                    Select Basic
+                </button>
+</div>
+<!-- Pro Tier (Highlighted) -->
+<div class="bg-surface-container p-8 rounded-xl border-2 border-primary-container flex flex-col justify-between relative shadow-2xl scale-105 z-10 overflow-hidden group">
+<div class="absolute top-0 right-0 bg-primary-container text-on-primary-fixed px-4 py-1 font-label-bold text-label-bold rounded-bl-lg">
+                    BEST VALUE
+                </div>
+<div>
+<div class="mb-8">
+<span class="font-label-bold text-label-bold text-primary-container uppercase tracking-widest">Most Popular</span>
+<h3 class="font-headline-lg text-headline-md md:text-headline-lg mt-2">Pro</h3>
+</div>
+<div class="flex items-baseline gap-1 mb-8">
+<span class="font-display-lg text-headline-lg text-primary-container">$59</span>
+<span class="text-on-surface-variant font-label-sm">/mo</span>
+</div>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">All Basic Benefits</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Towel Service</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Group Fitness Classes</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Nutrition Consultation</span>
+</li>
+</ul>
+</div>
+<button class="w-full py-4 bg-primary-container text-on-primary-fixed font-label-bold text-label-bold rounded-lg hover:brightness-110 active:scale-95 transition-all shadow-[0_0_20px_rgba(255,83,87,0.3)]">
+                    Get Pro Access
+                </button>
+</div>
+<!-- Elite Tier -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant flex flex-col justify-between group hover:border-primary-container/50 transition-all duration-300">
+<div>
+<div class="mb-8">
+<span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">Premium Choice</span>
+<h3 class="font-headline-lg text-headline-md md:text-headline-lg mt-2">Elite</h3>
+</div>
+<div class="flex items-baseline gap-1 mb-8">
+<span class="font-display-lg text-headline-lg text-primary-container">$99</span>
+<span class="text-on-surface-variant font-label-sm">/mo</span>
+</div>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">All Pro Benefits</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">4 Personal Training Sessions</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Recovery Zone &amp; Sauna</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-on-surface">Guest Passes (2/mo)</span>
+</li>
+</ul>
+</div>
+<button class="w-full py-4 border border-primary-container text-primary-container font-label-bold text-label-bold rounded-lg hover:bg-primary-container hover:text-on-primary-fixed transition-all duration-200">
+                    Go Elite
+                </button>
+</div>
+</div>
+</section>
+<!-- Aesthetic Imagery Block -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop mt-20">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center bg-surface-container-high rounded-xl overflow-hidden border border-outline-variant">
+<div class="h-[400px] relative overflow-hidden">
+<img alt="Premium gym atmosphere" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHBkUW18E04O6KQsqLJjiXBI6zimRKI0gF1DFloKB5zpk3anHso4yXbckRpqyEBpbhrWn4o0zBDv49NAKVdnXuBJQago_4mfrGyGn16X5hjvC5Cb4inS7o9ei1RDajuZaQJCw3GnIczoWYcB5irWuB0OjkW_6KzYKQhOHMFa6s1woR7xNE-yoArtINalzw7koiRC6q7Jhg5JLDPpXBWWedPlCUcFurh4fDagJNHWDoAEj1FgV35cDeWIFEetdS6x2bHm7HDJyqrETc"/>
+<div class="absolute inset-0 bg-primary-container/10 mix-blend-multiply pointer-events-none"></div>
+</div>
+<div class="p-8 md:p-12">
+<h2 class="font-headline-lg text-headline-lg mb-6">WHY IRON&amp;LIME?</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container text-3xl">fitness_center</span>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase">ELITE EQUIPMENT</h4>
+<p class="text-on-surface-variant font-body-md">Precision-engineered gear for maximum physiological results.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container text-3xl">groups</span>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase">EXPERT COMMUNITY</h4>
+<p class="text-on-surface-variant font-body-md">Join a network of driven individuals and world-class trainers.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary-container text-3xl">spa</span>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase">RECOVERY SUITE</h4>
+<p class="text-on-surface-variant font-body-md">Cryotherapy and sauna facilities to ensure you stay in peak form.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Micro-Interaction Section -->
+<section class="max-w-4xl mx-auto px-margin-mobile md:px-margin-desktop mt-20">
+<h2 class="font-headline-lg text-headline-lg text-center mb-gutter">FREQUENTLY ASKED</h2>
+<div class="space-y-2">
+<div class="bg-surface-container-low rounded-lg p-4 cursor-pointer hover:bg-surface-container transition-colors border border-outline-variant" onclick="this.querySelector('p').classList.toggle('hidden')">
+<div class="flex justify-between items-center">
+<span class="font-label-bold text-label-bold">Can I cancel my membership anytime?</span>
+<span class="material-symbols-outlined text-primary-container">expand_more</span>
+</div>
+<p class="hidden mt-4 text-on-surface-variant font-body-md transition-all">Yes, all our monthly memberships can be cancelled with 30 days notice. We believe in our service, so we don't lock you into long-term predatory contracts.</p>
+</div>
+<div class="bg-surface-container-low rounded-lg p-4 cursor-pointer hover:bg-surface-container transition-colors border border-outline-variant" onclick="this.querySelector('p').classList.toggle('hidden')">
+<div class="flex justify-between items-center">
+<span class="font-label-bold text-label-bold">Are training sessions included?</span>
+<span class="material-symbols-outlined text-primary-container">expand_more</span>
+</div>
+<p class="hidden mt-4 text-on-surface-variant font-body-md">Elite members receive 4 sessions monthly. Basic and Pro members can purchase individual or block sessions separately at the front desk or via our app.</p>
+</div>
+<div class="bg-surface-container-low rounded-lg p-4 cursor-pointer hover:bg-surface-container transition-colors border border-outline-variant" onclick="this.querySelector('p').classList.toggle('hidden')">
+<div class="flex justify-between items-center">
+<span class="font-label-bold text-label-bold">What are your opening hours?</span>
+<span class="material-symbols-outlined text-primary-container">expand_more</span>
+</div>
+<p class="hidden mt-4 text-on-surface-variant font-body-md">We are open 24/7 for all membership tiers. Key fob access is provided upon registration for after-hours training.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-20 border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="space-y-4">
+<div class="font-display-lg text-headline-md font-black text-primary-container">IRON&amp;LIME</div>
+<p class="text-on-surface-variant text-label-sm">Built for the strong, designed for the focused. Your sanctuary for physical transformation.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase mb-2">Company</h4>
+<a class="text-on-surface-variant text-label-sm hover:text-primary-container transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant text-label-sm hover:text-primary-container transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant text-label-sm hover:text-primary-container transition-colors" href="#">FAQ</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase mb-2">Explore</h4>
+<a class="text-on-surface-variant text-label-sm hover:text-primary-container transition-colors" href="#">Careers</a>
+<a class="text-on-surface-variant text-label-sm hover:text-primary-container transition-colors" href="#">Sustainability</a>
+<a class="text-on-surface-variant text-label-sm hover:text-primary-container transition-colors" href="#">Press Kit</a>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-bold text-label-bold text-on-surface uppercase mb-2">Newsletter</h4>
+<div class="flex bg-surface-container-low rounded-lg p-1 border border-outline-variant focus-within:border-primary-container transition-all">
+<input class="bg-transparent border-none focus:ring-0 text-on-surface text-label-sm w-full px-3" placeholder="Email" type="email"/>
+<button class="bg-primary-container text-on-primary-fixed p-2 rounded-lg material-symbols-outlined">arrow_forward</button>
+</div>
+<p class="text-on-surface-variant text-label-sm font-label-sm">© 2024 IRON&amp;LIME Fitness. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<!-- FAB -->
+<button class="fixed bottom-margin-mobile right-margin-mobile bg-primary-container text-on-primary-fixed p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all z-40 flex items-center gap-2 group">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-label-bold text-label-bold hidden group-hover:block transition-all">Quick Join</span>
+</button>
+</body></html>

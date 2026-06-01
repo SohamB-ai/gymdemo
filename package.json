@@ -1,0 +1,12 @@
+{
+  "name": "peak-energy-fitness-hub",
+  "version": "1.0.0",
+  "description": "Peak Energy Fitness Hub full-stack web application",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm start --prefix server",
+    "dev": "npm run dev:server & npm run dev:client"
+  }
+}

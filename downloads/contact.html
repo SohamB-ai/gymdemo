@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | IRON&amp;LIME Fitness</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-container-high": "#282a2b",
+                "on-primary": "#68000e",
+                "inverse-primary": "#bf0024",
+                "background": "#121415",
+                "on-primary-fixed-variant": "#930019",
+                "tertiary-fixed": "#e2e2e2",
+                "on-tertiary-container": "#282a2a",
+                "error-container": "#93000a",
+                "primary": "#ffb3af",
+                "surface-variant": "#333536",
+                "on-error": "#690005",
+                "primary-fixed": "#ffdad8",
+                "tertiary": "#c6c6c7",
+                "on-secondary": "#2e3133",
+                "error": "#ffb4ab",
+                "on-secondary-fixed": "#191c1e",
+                "on-primary-container": "#5c000b",
+                "surface-bright": "#38393a",
+                "outline-variant": "#5f3e3d",
+                "on-background": "#e2e2e3",
+                "tertiary-fixed-dim": "#c6c6c7",
+                "inverse-on-surface": "#2f3132",
+                "on-surface": "#e2e2e3",
+                "secondary-container": "#47494c",
+                "secondary-fixed": "#e1e2e5",
+                "on-tertiary": "#2f3131",
+                "on-surface-variant": "#e9bcb9",
+                "primary-container": "#ff5357",
+                "on-secondary-fixed-variant": "#444749",
+                "surface": "#121415",
+                "primary-fixed-dim": "#ffb3af",
+                "on-tertiary-fixed-variant": "#454747",
+                "surface-container-lowest": "#0c0e0f",
+                "surface-tint": "#ffb3af",
+                "outline": "#b08784",
+                "secondary-fixed-dim": "#c5c7c9",
+                "on-primary-fixed": "#410006",
+                "inverse-surface": "#e2e2e3",
+                "secondary": "#c5c7c9",
+                "surface-container-highest": "#333536",
+                "surface-dim": "#121415",
+                "on-tertiary-fixed": "#1a1c1c",
+                "surface-container-low": "#1a1c1d",
+                "on-secondary-container": "#b7b8bb",
+                "surface-container": "#1e2021",
+                "tertiary-container": "#909191",
+                "on-error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "gutter": "24px",
+                "margin-mobile": "16px",
+                "unit": "4px",
+                "margin-desktop": "64px",
+                "container-max": "1280px"
+            },
+            "fontFamily": {
+                "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+                "body-md": ["Plus Jakarta Sans", "sans-serif"],
+                "headline-md": ["Anton", "sans-serif"],
+                "display-lg": ["Anton", "sans-serif"],
+                "label-sm": ["Space Grotesk", "sans-serif"],
+                "headline-lg": ["Anton", "sans-serif"],
+                "headline-lg-mobile": ["Anton", "sans-serif"],
+                "label-bold": ["Space Grotesk", "sans-serif"]
+            },
+            "fontSize": {
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "500"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                "display-lg": ["72px", {"lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                "headline-lg": ["48px", {"lineHeight": "1.1", "fontWeight": "400"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "400"}],
+                "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            background: rgba(18, 20, 21, 0.7);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar Shell -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md shadow-md border-b border-surface-container-high">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-4">
+<div class="font-display-lg text-headline-md font-black tracking-tighter text-primary-container">
+                IRON&amp;LIME
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Home</a>
+<a class="font-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Classes</a>
+<a class="font-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Membership</a>
+<a class="font-label-bold text-on-surface-variant hover:text-primary-container transition-colors" href="#">Trainers</a>
+<a class="font-label-bold text-primary-container border-b-2 border-primary-container pb-1" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-white font-label-bold px-8 py-2 rounded-full hover:scale-105 active:scale-95 transition-all">
+                Join Now
+            </button>
+</div>
+</nav>
+<main class="pt-[80px] min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-[409px] md:h-[512px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 grayscale" data-alt="A cinematic, wide-angle shot of a high-end modern gym interior at dusk with atmospheric moody lighting. The space features industrial charcoal walls, polished concrete floors, and professional strength equipment. Piercing accents of electric lime neon lights trace the architectural lines of the ceiling. The atmosphere is quiet, intense, and focused, reflecting a sanctuary for serious fitness enthusiasts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_RqP1dZiKOVmFiu4--VMo1LSY_1RpydKDi9OSpmi03xaqdQ15VEgPgw4ym-cv7ygjmbHA8Txvw8GfcRnM2bAwkVevBpm3B1DGefe9pG0VuplmOWGOCNhjSE-o4F6cyVE_tBRVQv3l6XyazMp3EJYiF83bjAUG833Xq9Zk7Xo6azgJudQFJJaHbEVCHp9psTTqVPDuqqZe5vCUk4n7l5zCjnhSGth4SHjDjBA_WT3UeuxUiHiTyRizjh8m5LEqX2hzZIxsxgqNKXzY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+<div class="absolute inset-0 bg-primary-container/5 mix-blend-overlay"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg uppercase italic tracking-tighter">Reach Out</h1>
+<p class="text-on-surface-variant font-body-lg max-w-2xl mx-auto mt-4">Have questions about memberships or training programs? Our team is ready to help you shatter your limits.</p>
+</div>
+</section>
+<!-- Main Content Grid -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Form Card -->
+<div class="lg:col-span-7 bg-surface-container-low p-gutter md:p-xl rounded-xl border border-outline-variant/10">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-gutter">Send an Inquiry</h2>
+<form class="space-y-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="space-y-unit">
+<label class="font-label-bold text-on-surface-variant block mb-2">Full Name</label>
+<input class="w-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary-container text-on-background rounded-lg p-4" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-unit">
+<label class="font-label-bold text-on-surface-variant block mb-2">Email Address</label>
+<input class="w-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary-container text-on-background rounded-lg p-4" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-unit">
+<label class="font-label-bold text-on-surface-variant block mb-2">Subject</label>
+<select class="w-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary-container text-on-background rounded-lg p-4">
+<option>Membership Inquiry</option>
+<option>Personal Training</option>
+<option>Class Schedule</option>
+<option>General Feedback</option>
+</select>
+</div>
+<div class="space-y-unit">
+<label class="font-label-bold text-on-surface-variant block mb-2">Message</label>
+<textarea class="w-full bg-surface-container-high border-none focus:ring-2 focus:ring-primary-container text-on-background rounded-lg p-4" placeholder="How can we help you?" rows="5"></textarea>
+</div>
+<button class="w-full md:w-auto bg-primary-container text-white font-label-bold px-12 py-4 rounded-lg hover:shadow-[0_0_30px_rgba(255,83,87,0.3)] hover:scale-[1.02] transition-all" type="submit">
+                            Send Message
+                        </button>
+</form>
+</div>
+<!-- Info Sidebar -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Contact Details -->
+<div class="bg-surface-container p-gutter rounded-xl border border-outline-variant/10">
+<h3 class="font-headline-md text-headline-md mb-gutter">Information</h3>
+<div class="space-y-gutter">
+<div class="flex items-start gap-gutter">
+<span class="material-symbols-outlined text-primary-container text-3xl" data-icon="location_on">location_on</span>
+<div>
+<p class="font-label-bold text-on-surface mb-1">Physical Address</p>
+<p class="text-on-surface-variant">1248 Titanium Blvd, Suite 100<br/>Iron City, CA 90210</p>
+</div>
+</div>
+<div class="flex items-start gap-gutter">
+<span class="material-symbols-outlined text-primary-container text-3xl" data-icon="call">call</span>
+<div>
+<p class="font-label-bold text-on-surface mb-1">Phone Number</p>
+<p class="text-on-surface-variant">(555) 123-4567</p>
+</div>
+</div>
+<div class="flex items-start gap-gutter">
+<span class="material-symbols-outlined text-primary-container text-3xl" data-icon="schedule">schedule</span>
+<div>
+<p class="font-label-bold text-on-surface mb-1">Operating Hours</p>
+<ul class="text-on-surface-variant space-y-1 mt-1">
+<li class="flex justify-between gap-12"><span>Mon - Fri</span> <span>05:00 - 23:00</span></li>
+<li class="flex justify-between gap-12"><span>Saturday</span> <span>07:00 - 20:00</span></li>
+<li class="flex justify-between gap-12"><span>Sunday</span> <span>08:00 - 18:00</span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="flex-grow bg-surface-container-highest rounded-xl overflow-hidden relative min-h-[300px] border border-outline-variant/10 group">
+<img class="w-full h-full object-cover grayscale opacity-50 group-hover:opacity-70 transition-all duration-700" data-alt="A stylized, high-contrast digital map interface showing a city grid layout in dark charcoal and slate tones. A bright electric lime marker indicates the gym location. The map aesthetics match a premium fitness app, using deep blacks and vibrant neon accents to highlight major thoroughfares and the primary destination. The lighting is digital and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhnfiShl-5G8uythSrXAQVJpdkWXoHjHeYqemOgsUlEmBIv_ft0_CmreuaZx_TwIdHV3dX3tFuxUBvHSV4W3TjelQP7qRLtQg5xnG5eG8zmX9A8PIuCHlhr1_WDYHpTXVTWKXgc8gfV0dcrret9jGgM_2ZMzQSMNIci8y7c9gguZLA9pIFvYm4Snb1T0z9J50f-TurEqdAkJU3HDRA4TKMgCir9hB7Sc4mS_UoBprKe5funPal3bIe1-PkbGtxlVUeWxYcshIFrRk3"/>
+<div class="absolute inset-0 flex items-center justify-center bg-background/40 backdrop-blur-[2px] group-hover:backdrop-blur-0 transition-all">
+<div class="bg-primary-container text-white px-gutter py-2 rounded-full font-label-bold shadow-xl">
+                                View Map
+                            </div>
+</div>
+<div class="hidden" data-location="Los Angeles" style=""></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Secondary Action -->
+<section class="bg-surface-container-lowest py-xl border-t border-surface-container-high">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<span class="font-label-bold text-primary-container uppercase tracking-widest text-label-sm">Stay Updated</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mt-4 mb-gutter">Join our fitness community</h2>
+<div class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-grow bg-surface-container-high border-none text-on-background rounded-lg p-4 focus:ring-2 focus:ring-primary-container" placeholder="Enter email" type="email"/>
+<button class="bg-white text-background font-label-bold px-8 py-4 rounded-lg hover:bg-primary-container hover:text-white transition-all">
+                        Subscribe
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-background w-full py-xl border-t border-surface-container-high">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-7xl mx-auto px-margin-desktop">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-headline-md font-black text-primary-container mb-gutter">IRON&amp;LIME</div>
+<p class="text-on-surface-variant text-label-sm leading-relaxed">High-performance fitness gear and training environments for those who demand excellence.</p>
+</div>
+<div>
+<h4 class="font-label-bold text-on-surface mb-gutter uppercase tracking-wider">Quick Links</h4>
+<div class="flex flex-col gap-2">
+<a class="text-label-sm text-on-surface-variant hover:text-primary-container transition-colors" href="#">Privacy Policy</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary-container transition-colors" href="#">Terms of Service</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary-container transition-colors" href="#">FAQ</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-bold text-on-surface mb-gutter uppercase tracking-wider">Company</h4>
+<div class="flex flex-col gap-2">
+<a class="text-label-sm text-on-surface-variant hover:text-primary-container transition-colors" href="#">Careers</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary-container transition-colors" href="#">Sustainability</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-bold text-on-surface mb-gutter uppercase tracking-wider">Social</h4>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary-container" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-on-surface-variant hover:text-primary-container" href="#"><span class="material-symbols-outlined" data-icon="camera">camera</span></a>
+</div>
+<p class="mt-xl text-on-surface-variant text-label-sm">© 2024 IRON&amp;LIME Fitness. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for form submission
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Sending...';
+            btn.classList.add('opacity-50', 'pointer-events-none');
+            
+            setTimeout(() => {
+                btn.innerText = 'Message Sent!';
+                btn.classList.replace('bg-primary-container', 'bg-green-700');
+                btn.classList.remove('opacity-50');
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-green-700', 'bg-primary-container');
+                    btn.classList.remove('pointer-events-none');
+                    e.target.reset();
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+</body></html>

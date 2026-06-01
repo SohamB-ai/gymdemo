@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IRON&amp;LIME | High-Performance Gym</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(40, 42, 43, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        @keyframes subtle-zoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+        .animate-subtle-zoom {
+            animation: subtle-zoom 20s infinite alternate ease-in-out;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#282a2b",
+                        "on-primary": "#68000e",
+                        "inverse-primary": "#bf0024",
+                        "background": "#121415",
+                        "on-primary-fixed-variant": "#930019",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-tertiary-container": "#282a2a",
+                        "error-container": "#93000a",
+                        "primary": "#ffb3af",
+                        "surface-variant": "#333536",
+                        "on-error": "#690005",
+                        "primary-fixed": "#ffdad8",
+                        "tertiary": "#c6c6c7",
+                        "on-secondary": "#2e3133",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#191c1e",
+                        "on-primary-container": "#5c000b",
+                        "surface-bright": "#38393a",
+                        "outline-variant": "#5f3e3d",
+                        "on-background": "#e2e2e3",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "inverse-on-surface": "#2f3132",
+                        "on-surface": "#e2e2e3",
+                        "secondary-container": "#47494c",
+                        "secondary-fixed": "#e1e2e5",
+                        "on-tertiary": "#2f3131",
+                        "on-surface-variant": "#e9bcb9",
+                        "primary-container": "#ff5357",
+                        "on-secondary-fixed-variant": "#444749",
+                        "surface": "#121415",
+                        "primary-fixed-dim": "#ffb3af",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-container-lowest": "#0c0e0f",
+                        "surface-tint": "#ffb3af",
+                        "outline": "#b08784",
+                        "secondary-fixed-dim": "#c5c7c9",
+                        "on-primary-fixed": "#410006",
+                        "inverse-surface": "#e2e2e3",
+                        "secondary": "#c5c7c9",
+                        "surface-container-highest": "#333536",
+                        "surface-dim": "#121415",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-low": "#1a1c1d",
+                        "on-secondary-container": "#b7b8bb",
+                        "surface-container": "#1e2021",
+                        "tertiary-container": "#909191",
+                        "on-error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "unit": "4px",
+                        "margin-desktop": "64px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["plusJakartaSans"],
+                        "body-md": ["plusJakartaSans"],
+                        "headline-md": ["anton"],
+                        "display-lg": ["anton"],
+                        "label-sm": ["spaceGrotesk"],
+                        "headline-lg": ["anton"],
+                        "headline-lg-mobile": ["anton"],
+                        "label-bold": ["spaceGrotesk"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.1", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.1", "fontWeight": "400"}],
+                        "label-bold": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md shadow-md">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-margin-desktop py-4">
+<div class="font-display-lg text-headline-md font-black tracking-tighter text-primary-container">
+            IRON&amp;LIME
+        </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-primary-container font-label-bold border-b-2 border-primary-container pb-1" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold" href="#">Classes</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold" href="#">Membership</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold" href="#">Trainers</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-bold hover:scale-105 active:scale-95 transition-all">
+            Join Now
+        </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover animate-subtle-zoom opacity-60" data-alt="A cinematic, low-key action shot of a professional athlete performing a heavy deadlift in a modern industrial gym. The lighting is dramatic and high-contrast, with sharp shadows and piercing electric crimson highlights cutting through the dark atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIUkQrooVErq-HyU-5iWEbv9LGQT-Hx7kS3_yYtfI5kXNOa6RbP0ITeSMU3kzMpYF8F-V1t1o8qT7iC1tDULMMphlhs0XvBGsye1D5dHOZM4E29OShJE1zE6WogYVyNJjFHM6sHrqAd3bHQehLXBnzzkKrhldSzd0m7KAEga7UwLIEp9x4jvGEWP-rQLcrof0sSmcmQnRVqwJPZOWhnY4fGf9XvYLTs9GbjGDm6TAZVDnRjmD4QIvBGPlV-qMxo72gn71MbimAY-nn"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-margin-desktop w-full grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex flex-col gap-unit">
+<span class="text-primary-container font-label-bold tracking-widest mb-4">ELITE PERFORMANCE CENTER</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface uppercase leading-none mb-6">
+                    UNLEASH YOUR <br/><span class="text-primary-container">KINETIC</span> POTENTIAL
+                </h1>
+<p class="font-body-lg text-on-surface-variant max-w-md mb-10">
+                    Experience the fusion of high-performance engineering and professional coaching. Our sanctuary of focus is designed for those who refuse to settle for average.
+                </p>
+<div class="flex flex-wrap gap-gutter">
+<button class="bg-primary-container text-on-primary-container px-12 py-4 rounded font-label-bold text-lg hover:shadow-[0_0_20px_rgba(255,83,87,0.4)] transition-all active:scale-95">
+                        Start Today
+                    </button>
+<button class="border-2 border-outline text-on-surface px-12 py-4 rounded font-label-bold text-lg hover:border-primary hover:text-primary transition-all">
+                        View Classes
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-4">WHY IRON&amp;LIME?</h2>
+<div class="h-1 w-24 bg-primary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-gutter h-auto md:min-h-[600px]">
+<!-- Feature 1: Modern Equipment -->
+<div class="md:col-span-2 glass-card rounded-xl p-8 relative overflow-hidden group">
+<div class="relative z-10 h-full flex flex-col justify-end">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-4">fitness_center</span>
+<h3 class="font-headline-md text-on-surface mb-2">Modern Equipment</h3>
+<p class="text-on-surface-variant font-body-md max-w-sm">Precision-engineered strength and cardio machines. Built for athletes, accessible to everyone.</p>
+</div>
+<img class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSJrjJ9lOswSQ11Ag4CbY4wv3BmADdT7Yz_0ziR1E4OAIxw0mojRqWgbPm89jNe3jXN5AXXyG67lu1VOi6Nl6ZAf714Qs6pZaCLwmKvyTqYGj7WYUAgH9UCKFmdc8pp6GkhedDg98mdKG2ecbv-uJQ67bsHqFwIr8mLRx5-2OTGcmwh_UaX0OpacBzTRPUfCRQAxp4ogq56J_xInK2WzwSEGoI7vjyOYfc-NUZI_nBQbBxY8wOBuwN-8sQWMSsMuMhm38c3j77DFNB"/>
+</div>
+<!-- Feature 2: 24/7 Access -->
+<div class="glass-card rounded-xl p-8 flex flex-col justify-center items-center text-center border-primary-container/20 border-2">
+<span class="material-symbols-outlined text-primary-container text-6xl mb-6">schedule</span>
+<h3 class="font-headline-md text-on-surface mb-2">24/7 Access</h3>
+<p class="text-on-surface-variant font-body-md">Your goals don't sleep. Train on your schedule with secure biometric entry any time.</p>
+</div>
+<!-- Feature 3: Expert Coaching -->
+<div class="glass-card rounded-xl p-8 relative overflow-hidden group">
+<div class="relative z-10 h-full flex flex-col justify-end">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-4">groups</span>
+<h3 class="font-headline-md text-on-surface mb-2">Expert Coaching</h3>
+<p class="text-on-surface-variant font-body-md">Certified performance specialists providing data-driven programming.</p>
+</div>
+<img class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj5u1UYARSxFt1qj1iM1lgXiaa34tnX-nobeEkYljVEmrED6WgZC6tZZDmHG8hK9hmyd7vJIOKWC0IbbWh4KeAY1jr1CEhFYXoC9iEbGibtrdJwidf9_Z2ZR1qYypQ-bjJ2O2BJj0j3mv_FVrsqq7xiMi4ZZM1tteOA43JTO7XNwiOqn5eUFvBLg4g02Q0qkkJpJ2dzF-uv6tLzhHQTJKqt20kRPRyoEHZ_l3fNkavZMNX8Vb9S0mcnSMytMVKY5iWv1-8IyqPmc0t"/>
+</div>
+<!-- Feature 4: Recovery Suite -->
+<div class="md:col-span-2 glass-card rounded-xl p-8 flex items-center gap-gutter">
+<div class="flex-1">
+<h3 class="font-headline-md text-on-surface mb-2">Recovery Suite</h3>
+<p class="text-on-surface-variant font-body-md">Cryotherapy, infrared saunas, and compression therapy to ensure your body recovers as hard as it trains.</p>
+</div>
+<div class="hidden md:flex gap-4">
+<div class="bg-primary-container/10 p-4 rounded">
+<span class="material-symbols-outlined text-primary-container">ac_unit</span>
+</div>
+<div class="bg-primary-container/10 p-4 rounded">
+<span class="material-symbols-outlined text-primary-container">hot_tub</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Counter -->
+<section class="py-24 bg-background border-y border-outline-variant/30">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter text-center">
+<div>
+<div class="text-primary-container font-display-lg text-4xl md:text-6xl mb-2">15k+</div>
+<div class="text-on-surface-variant font-label-bold uppercase tracking-widest text-sm">Sq. Ft Facility</div>
+</div>
+<div>
+<div class="text-primary-container font-display-lg text-4xl md:text-6xl mb-2">50+</div>
+<div class="text-on-surface-variant font-label-bold uppercase tracking-widest text-sm">Elite Classes</div>
+</div>
+<div>
+<div class="text-primary-container font-display-lg text-4xl md:text-6xl mb-2">12</div>
+<div class="text-on-surface-variant font-label-bold uppercase tracking-widest text-sm">Expert Coaches</div>
+</div>
+<div>
+<div class="text-primary-container font-display-lg text-4xl md:text-6xl mb-2">100%</div>
+<div class="text-on-surface-variant font-label-bold uppercase tracking-widest text-sm">Commitment</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface-container">
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-4 uppercase">THE KINETIC COMMUNITY</h2>
+<p class="text-on-surface-variant font-body-lg">Hear from those who've transformed their lives at IRON&amp;LIME.</p>
+</div>
+<div class="flex gap-4">
+<button class="p-4 rounded-full border border-outline hover:border-primary-container hover:text-primary-container transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="p-4 rounded-full bg-primary-container text-on-primary-container hover:scale-110 transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-high p-8 rounded relative border-b-2 border-transparent hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary-container/10 text-7xl absolute top-4 right-4">format_quote</span>
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface mb-8 italic">"The level of coaching here is unparalleled. I've been to many gyms, but IRON&amp;LIME is the first place that actually treated me like an athlete."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-variant border border-outline-variant">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs76v9shMKU31q_kerBXABP6w5fHIsl64JLOWfgBAkBAFXlE0RbL9XyWrPujPsHNiqpGznUhdpFz4B3H7U9Hu8gaC6GqLlHG2f5ga3ATi_wFiCMDzWDq-0v3Sb5dqqtxux3IFB6BTndKxdBGNJ1smnOyC3NWKwWz-x0ZtYN5qlAwgdcFE4Li3FuKJi9kz1483LwEvb2tfTHo7yLClEtohBUW-vx87m-bdnYDVFH4rEMHN-f0aHJQzls6JUcC0yCZXickstKbMjNT-Q"/>
+</div>
+<div>
+<div class="font-label-bold text-on-surface">Marcus Thorne</div>
+<div class="text-label-sm text-on-surface-variant">Member since 2022</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-high p-8 rounded relative border-t-4 border-primary-container">
+<span class="material-symbols-outlined text-primary-container/10 text-7xl absolute top-4 right-4">format_quote</span>
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface mb-8 italic">"24/7 access changed the game for me. As a nurse, my schedule is all over the place. Now I never have an excuse to miss a session."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-variant border border-outline-variant">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_w0JgOdUuIFg46Emy8kT5BJRDK1BtIvtYATSI2Ogzk_zYm6sqaNhfoaosPWoz_1U0LXdHXy6voEfEsjVO0ZLPh2_CbCXC-2uz2ioolxjwpzPLXNFlZwwMnZpPexv7KaclIlFuwJM_pDv3pJxLSA7EeR4ygSzcxOEUctQ91QJUwW1fzg2C5eoogVgxjHRHfdYwUPYrDqjkK73qwBGHajqg72CuF3PUxyHg2NKPUvIgDuhsZ01-crU1XeTRbahTz1eyyUJur0qbwdJu"/>
+</div>
+<div>
+<div class="font-label-bold text-on-surface">Sarah Jenkins</div>
+<div class="text-label-sm text-on-surface-variant">Member since 2023</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-high p-8 rounded relative border-b-2 border-transparent hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary-container/10 text-7xl absolute top-4 right-4">format_quote</span>
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface mb-8 italic">"The equipment is top-notch. You won't find better lifting racks or recovery tech anywhere else. Truly a premium experience."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-variant border border-outline-variant">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJYvabXij7BxE7AQsRCk6tP3Co2SvOOiQcF2-pfjT13_CchZ-dnFbUeHynXd5D1Gx7HT4yKy6dijvGoDEc91n_O7QLSgJeIzwxgxyaGJtCY53wxQfdV9u4MbO8PiF3IiG72Z5mFi_Izn3bEYo0MHdMu-lX_pfWFRQ4U_1JNTOa-0zNjaTAqBG7Dc5m226YE8QtMjeY5LHBd4gXmowX_99bWXuLg1UnB3JjNtlbHDltILgpgbTK2N0zG5wZZEZugeQr5EpZE0324K9o"/>
+</div>
+<div>
+<div class="font-label-bold text-on-surface">David Chen</div>
+<div class="text-label-sm text-on-surface-variant">Member since 2021</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 relative overflow-hidden bg-primary-container">
+<div class="relative z-10 max-w-7xl mx-auto px-margin-desktop text-center flex flex-col items-center">
+<h2 class="font-display-lg text-4xl md:text-7xl text-on-primary-container mb-6 uppercase">READY TO REDEFINE YOUR LIMITS?</h2>
+<p class="text-on-primary-container/90 text-body-lg max-w-2xl mb-12">Join the elite community today. Get a complimentary performance assessment and 3 personal training sessions when you sign up this month.</p>
+<button class="bg-on-primary-container text-primary-container px-12 py-6 rounded font-display-lg text-2xl hover:scale-105 transition-all shadow-2xl">
+                JOIN THE ELITE
+            </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-24 border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-7xl mx-auto px-margin-desktop">
+<div class="flex flex-col gap-4">
+<div class="font-display-lg text-headline-md font-black text-primary-container">IRON&amp;LIME</div>
+<p class="text-on-surface-variant font-body-md mt-4">Elevating human potential through science-backed training and elite-tier environments.</p>
+<div class="flex gap-4 mt-6">
+<a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined">brand_awareness</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-on-surface font-label-bold mb-4 uppercase tracking-wider">Quick Links</h4>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">Classes</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">Trainers</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">Membership</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">Schedule</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-on-surface font-label-bold mb-4 uppercase tracking-wider">Support</h4>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">FAQ</a>
+<a class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-on-surface font-label-bold mb-4 uppercase tracking-wider">Newsletter</h4>
+<p class="text-on-surface-variant font-label-sm mb-4">Receive training tips and exclusive event invites.</p>
+<div class="flex flex-col gap-2">
+<input class="bg-surface-container-high border-outline-variant border rounded px-4 py-2 text-on-surface focus:ring-1 focus:ring-primary-container outline-none" placeholder="Email Address" type="email"/>
+<button class="bg-primary-container text-on-primary-container py-2 rounded font-label-bold hover:bg-primary transition-colors">Subscribe</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-margin-desktop mt-24 pt-8 border-t border-outline-variant/20 text-center">
+<p class="text-on-surface-variant font-label-sm">© 2024 IRON&amp;LIME Fitness. All rights reserved.</p>
+</div>
+</footer>
+<script>
+    const observerOptions = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('opacity-100', 'translate-y-0');
+                entry.target.classList.remove('opacity-0', 'translate-y-10');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('section > div').forEach(el => {
+        el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+        observer.observe(el);
+    });
+</script>
+</body></html>

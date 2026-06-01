@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#556d00",
+                    "on-background": "#e1e3e4",
+                    "on-tertiary-fixed-variant": "#474646",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "on-secondary-container": "#511500",
+                    "background": "#111415",
+                    "on-secondary-fixed": "#390c00",
+                    "tertiary-container": "#e5e2e1",
+                    "surface": "#111415",
+                    "inverse-primary": "#506600",
+                    "on-surface-variant": "#c4c9ac",
+                    "tertiary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#323536",
+                    "primary-fixed": "#c3f400",
+                    "surface-variant": "#323536",
+                    "surface-container-lowest": "#0c0f10",
+                    "secondary-fixed": "#ffdbcf",
+                    "on-primary-fixed": "#161e00",
+                    "surface-container": "#1d2021",
+                    "primary-container": "#c3f400",
+                    "surface-container-low": "#191c1d",
+                    "on-primary": "#283500",
+                    "error-container": "#93000a",
+                    "surface-dim": "#111415",
+                    "on-tertiary": "#313030",
+                    "on-tertiary-container": "#656464",
+                    "on-primary-fixed-variant": "#3c4d00",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "secondary-container": "#fa5c1c",
+                    "secondary-fixed-dim": "#ffb59c",
+                    "on-error": "#690005",
+                    "primary": "#ffffff",
+                    "secondary": "#ffb59c",
+                    "outline": "#8e9379",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#abd600",
+                    "surface-bright": "#373a3b",
+                    "on-surface": "#e1e3e4",
+                    "surface-container-high": "#282a2b",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#832700",
+                    "surface-tint": "#abd600",
+                    "inverse-surface": "#e1e3e4",
+                    "inverse-on-surface": "#2e3132",
+                    "tertiary": "#ffffff",
+                    "outline-variant": "#444933",
+                    "on-secondary": "#5c1900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "sm": "12px",
+                    "gutter": "24px",
+                    "md": "24px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Montserrat"],
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-bold": ["Inter"],
+                    "headline-lg": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .trainer-card:hover .trainer-image {
+            transform: scale(1.05);
+        }
+        .glass-effect {
+            backdrop-filter: blur(12px);
+            background: rgba(28, 28, 30, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar Shell -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md dark:bg-background/80 shadow-md">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-margin-desktop py-4">
+<div class="font-display-lg text-headline-md font-black tracking-tighter text-primary-fixed dark:text-primary-fixed">
+                IRON&amp;LIME
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-bold text-label-bold" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-bold text-label-bold" href="#">Classes</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-bold text-label-bold" href="#">Membership</a>
+<a class="text-primary-fixed font-bold border-b-2 border-primary-fixed pb-1 font-label-bold text-label-bold" href="#">Trainers</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-bold text-label-bold" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-fixed px-6 py-2 rounded-full font-label-bold text-label-bold hover:scale-105 transition-transform duration-200 active:scale-95">
+                Join Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-xl">
+<!-- Hero Header -->
+<section class="max-w-7xl mx-auto px-margin-desktop mb-xl text-center">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Elite <span class="text-primary-fixed">Architects</span> of Strength</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Meet the world-class professionals dedicated to pushing your limits. Our trainers don't just instruct; they transform.
+            </p>
+</section>
+<!-- Trainers Bento Grid -->
+<section class="max-w-7xl mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Trainer Card 1 - High Intensity -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-surface-container trainer-card h-[500px]">
+<img class="w-full h-full object-cover trainer-image transition-transform duration-700 brightness-75 group-hover:brightness-90" data-alt="A professional male strength coach with a focused expression standing in a high-end dark gym. The lighting is dramatic and moody with electric lime accents reflecting off weight equipment. The style is high-contrast and professional, emphasizing a sanctuary of focus with charcoal and black tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwFPzJIKFz1CvCFaSwXWDgCft2hrXJR6n20Iw1toJ2SBvN_C2f-vwfAy8EDtV2XiLw19KKNRPULN8MBhNCehdMxMqE31hA10DnvnayjncHZGEbcVmrr03kzcB6OBoKE2ylRWOZpBsoLvYutWd8TP1PzEgAtz8u9UlQ2FW5SoZN_3BYVsoD57-0JTQmVKNSnVAGZ5MqPF7tucqj11ZNKcZ3OMHhqPVFePchR3Zlbr_82oWm0XsHB6Zri6eMbeiKhvBnz9RtWbc2QAGp"/>
+<div class="absolute bottom-0 left-0 w-full p-lg glass-effect border-t border-white/10">
+<div class="flex justify-between items-end">
+<div>
+<span class="bg-primary-container/20 text-primary-fixed px-3 py-1 rounded-full text-label-sm font-label-bold mb-2 inline-block">Head Strength Coach</span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Marcus Vane</h3>
+<p class="font-body-md text-on-surface-variant italic mt-2">"True strength is forged in the silence of the grind, long after the motivation has faded."</p>
+</div>
+<div class="flex gap-sm">
+<span class="material-symbols-outlined text-primary-fixed cursor-pointer hover:scale-110 transition-transform">share</span>
+<span class="material-symbols-outlined text-primary-fixed cursor-pointer hover:scale-110 transition-transform">info</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Trainer Card 2 - Nutrition -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container trainer-card h-[500px]">
+<img class="w-full h-full object-cover trainer-image transition-transform duration-700 brightness-75 group-hover:brightness-90" data-alt="A female nutrition expert in athletic wear smiling in a bright but moody modern kitchen studio. Soft electric lime backlighting creates a professional atmosphere. The aesthetic is clean and athletic, using a dark charcoal palette with vibrant green highlights to evoke health and discipline." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6rgtWpkN6fdwnW2kOHB0sLgkolKCVXMc-UEVNfQiwBdxkIbhxwRup2W__KVIOrFO5dJ_z0LRjmIEclkLmc3E34S5QVNj_sC7HWI9ochbXbWq1ysr9OAoAlUUjMbMYfV-V4OhKlVL5YxrZCEEAjPrF0NnzhNtjsyICOMd_dgblNfd1fgH1ykDHdTttddgfNvoVeJu-OWdLOg0CnP2RVb8_I6N0RZLphV1wzSReGaqHZYxMP1vLDRq4U3IffB0NRN2mda4JL5aNvFGg"/>
+<div class="absolute bottom-0 left-0 w-full p-lg glass-effect border-t border-white/10">
+<span class="bg-primary-container/20 text-primary-fixed px-3 py-1 rounded-full text-label-sm font-label-bold mb-2 inline-block">Nutrition Expert</span>
+<h3 class="font-headline-md text-headline-md text-primary">Sarah Chen</h3>
+<p class="font-body-md text-on-surface-variant mt-2 line-clamp-2">Fueling peak performance through science-backed protocols.</p>
+</div>
+</div>
+<!-- Trainer Card 3 - Yoga/Mobility -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container trainer-card h-[400px]">
+<img class="w-full h-full object-cover trainer-image transition-transform duration-700 brightness-75 group-hover:brightness-90" data-alt="A professional yoga instructor performing a complex pose in a minimalist studio with dark textured walls. The lighting is soft and directional, highlighting muscle definition. The design system's signature electric lime glow appears as a subtle floor reflection. The mood is serene and elite." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGDieSPinBxD5flRo5jzRm5WvkadiuVBOlfpn8mTCU_2osHjd_YklazGxGOpkIvu4e3VUVNVlb0OKA5939eCeocT9BV3kEjnkDDgI-zk5rry20eXbggDvCez8D8b2ddNjamleFR_qTL2XCjU5iLOeW_1dbu32LjpGu_RpzMGZz3dbO9yJu1d8Wb_NZAtlRRd8HDDUFB2z7kAOt6IBq0QGijCELUrw-SBp8ZUHKidV8vT-29NQsWyZQfPEeL1Dup999I_1vxIxqD3Qb"/>
+<div class="absolute bottom-0 left-0 w-full p-md glass-effect border-t border-white/10">
+<span class="bg-primary-container/20 text-primary-fixed px-3 py-1 rounded-full text-label-sm font-label-bold mb-2 inline-block">Mobility Specialist</span>
+<h3 class="font-headline-md text-headline-md text-primary">Elena Rodriguez</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Mastering the art of fluid power.</p>
+</div>
+</div>
+<!-- Trainer Card 4 - Combat/HIIT -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container trainer-card h-[400px]">
+<img class="w-full h-full object-cover trainer-image transition-transform duration-700 brightness-75 group-hover:brightness-90" data-alt="A rugged male boxing trainer with wrapped hands standing in a gritty, high-contrast gym environment. Dramatic shadows emphasize a sense of discipline. Electric lime neon tubing in the background provides a modern, high-octane energy. The atmosphere is dark, professional, and intense." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA67HsVdilYJe3N7CFmizFP_x_Wy-28wtsJEbTmCT_GxGLPNlEtDJNBi9a9xrOwSSzEu99h1zg3sNz4Pdg1Ezk3ipk6orxiEIrKex6AFLihAeGvbQFJpqAu6l8X-6V-g8GJeAsdktax5DP91QDo22nfoHf2RWfREkbjvRLoSy_XoCwT-jM_TzTbZ4VZdB87fWZQLSewUCs4RGM-ehfO1enpzPkCIkIMi7KN2gUqvWOYmYdI9elZh5yzCUHnXEtR8LBKGH_lF5ka4vUT"/>
+<div class="absolute bottom-0 left-0 w-full p-md glass-effect border-t border-white/10">
+<span class="bg-primary-container/20 text-primary-fixed px-3 py-1 rounded-full text-label-sm font-label-bold mb-2 inline-block">HIIT &amp; Combat</span>
+<h3 class="font-headline-md text-headline-md text-primary">Jaxson Thorne</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Building mental grit through intensity.</p>
+</div>
+</div>
+<!-- Trainer Card 5 - Athletics -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container trainer-card h-[400px]">
+<img class="w-full h-full object-cover trainer-image transition-transform duration-700 brightness-75 group-hover:brightness-90" data-alt="A professional athlete and coach jogging on a high-tech indoor track. The lighting is cinematic with deep blacks and sharp electric lime accents on the track lines. The style is athletic, modern, and focused on high performance. The overall aesthetic feels elite and welcoming." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm5JNLPDD5oC3Mrgo84Jtmfc5bmywAXlXFeYylv9IEwxAzGfFsOzfWmGMUnWVI_eMZexsLKZX7JN5lRrWAR-gEvtwE-fG04QzX-tyXqdc5usGceK3ulhEUqL5ND5nD6qeTUSeCaz9mc1iN5Jq7RfXhMIWzHUff_WOFN3aD10pvUN6KJOKqaY5tNsOKWIIQHxoJwqmAhvS6RlDvveN7Te6M3stIU4UsI-6ZhLKzXSkhBQhxW3LT_Bi9r68KqcrvBaPhfapKGZa_NpzW"/>
+<div class="absolute bottom-0 left-0 w-full p-md glass-effect border-t border-white/10">
+<span class="bg-primary-container/20 text-primary-fixed px-3 py-1 rounded-full text-label-sm font-label-bold mb-2 inline-block">Athletic Performance</span>
+<h3 class="font-headline-md text-headline-md text-primary">David Okafor</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Unlocking elite speed and agility.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-xl max-w-7xl mx-auto px-margin-desktop">
+<div class="bg-surface-container-high rounded-xl p-lg flex flex-col md:flex-row items-center justify-between border border-primary-fixed/20">
+<div class="text-center md:text-left mb-gutter md:mb-0">
+<h2 class="font-headline-lg text-headline-lg text-primary">Not sure who's the <span class="text-primary-fixed">right fit?</span></h2>
+<p class="font-body-md text-on-surface-variant mt-2">Take our 2-minute quiz to find the perfect coach for your specific goals.</p>
+</div>
+<button class="bg-primary-container text-on-primary-fixed px-xl py-4 rounded-full font-label-bold text-label-bold hover:shadow-[0_0_20px_rgba(195,244,0,0.4)] transition-all duration-300">
+                    Start Match Quiz
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-7xl mx-auto px-margin-desktop">
+<div class="col-span-1 md:col-span-2">
+<div class="font-display-lg text-headline-md font-black text-primary-fixed mb-4">
+                    IRON&amp;LIME
+                </div>
+<p class="text-on-surface-variant font-body-md max-w-md">
+                    Premium fitness culture for those who demand more from their environment and themselves. Join the elite.
+                </p>
+</div>
+<div>
+<h4 class="text-primary-fixed font-label-bold text-label-bold mb-4 uppercase tracking-widest">Resources</h4>
+<div class="flex flex-col gap-sm">
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">FAQ</a>
+</div>
+</div>
+<div>
+<h4 class="text-primary-fixed font-label-bold text-label-bold mb-4 uppercase tracking-widest">Company</h4>
+<div class="flex flex-col gap-sm">
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-label-sm text-label-sm" href="#">Sustainability</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-margin-desktop mt-xl pt-base border-t border-surface-container-highest/10 text-center">
+<p class="text-on-surface-variant font-label-sm text-label-sm">© 2024 IRON&amp;LIME Fitness. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Atmospheric Micro-interaction: Subtle parallax on cards
+        document.addEventListener('mousemove', (e) => {
+            const cards = document.querySelectorAll('.trainer-card');
+            const mouseX = e.clientX;
+            const mouseY = e.clientY;
+
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect();
+                const cardX = rect.left + rect.width / 2;
+                const cardY = rect.top + rect.height / 2;
+                
+                const angleX = (mouseY - cardY) / 100;
+                const angleY = (cardX - mouseX) / 100;
+
+                // Only apply if mouse is somewhat near the card to prevent constant movement
+                const dist = Math.sqrt(Math.pow(mouseX - cardX, 2) + Math.pow(mouseY - cardY, 2));
+                if (dist < 400) {
+                    card.style.transform = `perspective(1000px) rotateX(${angleX}deg) rotateY(${angleY}deg)`;
+                } else {
+                    card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg)`;
+                }
+            });
+        });
+
+        // Reset transform on mouse leave
+        document.querySelectorAll('.trainer-card').forEach(card => {
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg)`;
+            });
+        });
+    </script>
+</body></html>
